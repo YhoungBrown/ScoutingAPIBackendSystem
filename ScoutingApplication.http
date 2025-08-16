@@ -1,0 +1,6 @@
+@ScoutingApplication_HostAddress = http://localhost:5199
+
+GET {{ScoutingApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
